@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <link rel="stylesheet" href="Style2.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="head">Student Registration Form</h1>
+      <form action="mailto:nehas@gmail.com" method="post" target="_blank">
+        <table cellspacing="20" cellpadding="10">
+          <div class="row">
+            <tr>
+              <td><label for="rollno">Roll no :</label></td>
+              <td>
+                <input
+                  type="number"
+                  class="input"
+                  name="rollno"
+                  id="rollno"
+                  pattern="[0-9]{5}"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="sname">Student Name :</label></td>
+              <td>
+                <input type="text" class="input" name="sname" id="sname" />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="fname">Father's Name :</label></td>
+              <td>
+                <input type="text" class="input" name="fname" id="fname" />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="dob">Data of Birth :</label></td>
+              <td>
+                <input
+                  type="date"
+                  name="dob"
+                  id="dob"
+                  value="2000-01-01"
+                  max="2030-12-01"
+                  min="1990-12-01"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="mno">Mobile No :</label></td>
+              <td>
+                <input
+                  type="tel"
+                  class="input"
+                  name="mno"
+                  id="mno"
+                  pattern="[6-9][0-9]{9}"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="email">Email Id :</label></td>
+              <td>
+                <input type="text" class="input" name="email" id="email" />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="pwd">Password :</label></td>
+              <td>
+                <input type="password" class="input" name="pwd" id="pwd" />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="gender">Gender :</label></td>
+              <td>
+                <input type="radio" name="gender" id="male" value="Male" />
+                <label for="male">Male</label>
+                <input type="radio" name="gender" id="female" value="Female" />
+                <label for="female">Female</label>
+                <input type="radio" name="gender" id="other" value="Other" />
+                <label for="other">Other</label>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <label for="">12 <sup>th </sup>Mark :</label>
+              </td>
+              <td>
+                <input
+                  type="range"
+                  name=""
+                  id=""
+                  step="1"
+                  min="10"
+                  max="100"
+                  oninput="this.nextElementSibling.value=this.value"
+                />
+                <output></output><label for="">%</label>
+              </td>
+            </tr>
+            <tr>
+              <td><label for="dept">Department :</label></td>
+              <td>
+                <input type="checkbox" name="CSC" id="CSC" />
+                <label for="CSC">CSC</label>
+                <input type="checkbox" name="IT" id="IT" />
+                <label for="IT">IT</label>
+                <input type="checkbox" name="ECE" id="ECE" />
+                <label for="ECE">ECE</label>
+                <input type="checkbox" name="Civil" id="Civil" />
+                <label for="Civil">Civil</label>
+                <input type="checkbox" name="Mech" id="Mech" />
+                <label for="Mech">Mech</label>
+              </td>
+            </tr>
+            <tr>
+              <td><label for="Course">Course :</label></td>
+              <td>
+                <select name="Course" class="input" id="Course">
+                  <option value="">--Select Your Course--</option>
+                  <optgroup label="Undergraduate">
+                    <option value="Bsc">Bsc</option>
+                    <option value="BE">BE</option>
+                    <option value="Bcom">Bcom</option>
+                    <option value="BCA">BCA</option>
+                  </optgroup>
+                  <optgroup label="Postgraduate">
+                    <option value="Bsc">Msc</option>
+                    <option value="BE">ME</option>
+                    <option value="Bcom">Mcom</option>
+                    <option value="BCA">MCA</option>
+                  </optgroup>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td><label for="sphoto">Student Photo :</label></td>
+              <td>
+                <input
+                  type="file"
+                  name="sphoto"
+                  id="sphoto"
+                  accept=".png, .jpg"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td><label for="state">State :</label></td>
+              <td><input list="slist" class="input" id="state" name="state" /></td>
+            </tr>
+            <tr>
+              <td><label for="address">Address :</label></td>
+              <td>
+                <textarea
+                  name="address"
+                  id="address"
+                  rows="5"
+                  cols="33"
+                ></textarea>
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td>
+                <input type="reset" class="btn" />
+                <input type="submit" class="btn" value="Register" id="" />
+              </td>
+            </tr>
+          </div>
+        </table>
+        <datalist id="slist">
+          <select name="slist" id="slist">
+            <option value="Telangana">Telangana</option>
+            <option value="Tamilnadu">Tamilnadu</option>
+            <option value="Kerala">Kerala</option>
+            <option value="Mumbai">Mumbai</option>
+            <option value="Goa">Goa</option>
+            <option value="Uttarakhand">Uttarakhand</option>
+            <option value="Punjab">Punjab</option>
+            <option value="Haryana">Haryana</option>
+            <option value="Rajasthan">Rajasthan</option>
+            <option value="Uttar Pradesh">Uttar Pradesh</option>
+          </select>
+        </datalist>
+      </form>
+    </div>
+  </body>
+</html>

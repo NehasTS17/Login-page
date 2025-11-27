@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+    background-image: url("https://cdn.pixabay.com/photo/2021/12/07/12/34/church-6853153_1280.jpg");
+    background-size: 100%;
+}
+
+.Lcontainer {
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.442);
+}
+
+.Scontainer {
+
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.442);
+}
+
+h1 {
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.form {
+    margin: 30px;
+    display: grid;
+    justify-content: center;
+}
+
+input {
+    width: 310px;
+    height: 30px;
+    border-radius: 9px;
+    border: 1px solid rgba(128, 128, 128, 0.522);
+    text-indent: 10px;
+}
+
+#btn {
+
+    color: white;
+    background-color: blueviolet;
+    border: none;
+    font-size: medium;
+    font-weight: bold;
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.442);
+}
+
+.log {
+   margin-top: 30px;
+   margin-left: 10px;
+}
+
+p {
+    font-size: small;
+}
+
+a {
+    text-decoration: none;
+    color: blueviolet;
+    padding-left: 3px;
+}
